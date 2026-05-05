@@ -17,14 +17,14 @@
 // Wi-Fi Settings
 // ============================
 
-char ssid[] = "YOUR_WIFI_NAME";
+char ssid[] = "WhiteSky-Tivoli";
 char pass[] = "YOUR_WIFI_PASSWORD";
 
 // ============================
 // Blynk Settings
 // ============================
 
-const char BLYNK_AUTH_TOKEN[] = "YOUR_BLYNK_AUTH_TOKEN";
+const char BLYNK_AUTH_TOKEN[] = "bCaGEAZ1E0WSBSKg4dURZBkppIIqU8UV";
 const char serverAddress[] = "blynk.cloud";
 const int serverPort = 443;
 
